@@ -5,7 +5,7 @@
 using namespace geode::prelude;
 
 class $modify(TextGameObject) {
-	void updateTextObject(gd::string text, bool defaultFont) {
+	void updateTextObject(std::string text, bool defaultFont) {
 		if (PlayLayer::get() && Mod::get()->getSettingValue<bool>("censor-text-objects")) // don't replace text in the editor
 			text = Filter::BasicText::filter(text);
 

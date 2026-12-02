@@ -1,12 +1,12 @@
 {
-  "geode": "5.10.1",
+  "geode": "6.0.0",
   "gd": {
-    "win": "2.2081",
-    "mac": "2.2081",
-    "android": "2.2081",
-    "ios": "2.2081"
+    "win": "2.2091",
+    "mac": "2.2091",
+    "android": "2.2091",
+    "ios": "2.2091"
   },
-  "version": "v1.2.1",
+  "version": "v1.2.2",
   "id": "coderqc.gdswearfilter",
   "name": "Swear Filter",
   "developer": "CoderQC",
@@ -26,6 +26,7 @@
     "enhancement",
     "interface"
   ],
+  "early-load": false,
   "settings": {
     "filter-level": {
       "type": "int",

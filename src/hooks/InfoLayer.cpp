@@ -6,9 +6,9 @@ using namespace geode::prelude;
 
 class $modify(InfoLayer)
 {
-	bool init(GJGameLevel* level, GJUserScore* score, GJLevelList* list)
+	bool init(GJGameLevel* level, GJUserScore* score, GJLevelList* list, GJEditorSoundConfig* soundConfig)
 	{
-		if (!InfoLayer::init(level, score, list))
+		if (!InfoLayer::init(level, score, list, soundConfig))
 			return false;
 
 		if (Mod::get()->getSettingValue<bool>("censor-level-names")) {
