@@ -16,4 +16,10 @@ using namespace geode::prelude;
 #include "Filter/Filter.hpp"
 
 
-
+#include "../include/SwearFilterAPI.hpp"
+#include "SFHooksManager.hpp"
+namespace SwearFilterAPI {
+	inline void registerLabelNodeID(std::string nodeId) {
+		SFHooksManager::get().m_registeredNodeIDs.insert(nodeId);
+	};
+}
